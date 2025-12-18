@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #0f3d2e, #061a14);
+  color: #f1f5f3;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgba(6, 26, 20, 0.95);
+  box-shadow: 0 4px 20px rgba(46, 204, 113, 0.4);
+}
+
+.navbar h1 {
+  color: #2ecc71;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.navbar a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #f1f5f3;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #2ecc71;
+  border-bottom: 2px solid #2ecc71;
+  padding-bottom: 4px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  height: 65vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  color: #2ecc71;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  max-width: 700px;
+}
+
+/* ================= SECTION ================= */
+.section {
+  padding: 70px 60px;
+}
+
+/* Card elegan */
+.glow-card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 35px;
+  margin-bottom: 30px;
+  border-left: 6px solid #2ecc71;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.glow-card h2 {
+  color: #2ecc71;
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+}
+
+/* ================= GRID LAYANAN ================= */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.box {
+  padding: 25px;
+  text-align: center;
+  border-radius: 14px;
+  background: rgba(6, 26, 20, 0.9);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.box:hover {
+  transform: translateY(-6px);
+  background: rgba(46, 204, 113, 0.15);
+  box-shadow: 0 10px 25px rgba(46, 204, 113, 0.5);
+}
+
+/* ================= TABLE ================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+th {
+  background: rgba(46, 204, 113, 0.2);
+  color: #2ecc71;
+  font-weight: 600;
+}
+
+tr:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  text-align: center;
+  padding: 25px;
+  background: #061a14;
+  color: #cfded7;
+  font-size: 0.9rem;
+  border-top: 2px solid #2ecc71;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #0b3d2e, #071f17);
+  color: #f4f6f5;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 60px;
+  background: #06261c;
+  box-shadow: 0 4px 18px rgba(212, 175, 55, 0.35);
+}
+
+.navbar h1 {
+  color: #d4af37; /* emas */
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.navbar a {
+  margin-left: 24px;
+  text-decoration: none;
+  color: #f4f6f5;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #d4af37;
+  border-bottom: 2px solid #d4af37;
+  padding-bottom: 4px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  height: 65vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  color: #d4af37;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  max-width: 750px;
+  line-height: 1.8;
+  opacity: 0.95;
+}
+
+/* ================= SECTION ================= */
+.section {
+  padding: 70px 70px;
+}
+
+/* ================= CARD PROFIL ================= */
+.glow-card {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 18px;
+  padding: 40px;
+  margin-bottom: 35px;
+  border-left: 7px solid #d4af37;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+}
+
+.glow-card h2 {
+  color: #d4af37;
+  margin-bottom: 18px;
+  font-size: 1.9rem;
+}
+
+/* ================= GRID LAYANAN ================= */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 28px;
+}
+
+.box {
+  padding: 28px;
+  text-align: center;
+  border-radius: 16px;
+  background: rgba(6, 38, 28, 0.95);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.45);
+  transition: 0.35s;
+  font-weight: 500;
+}
+
+.box:hover {
+  transform: translateY(-6px);
+  background: rgba(212, 175, 55, 0.15);
+  box-shadow: 0 12px 30px rgba(212, 175, 55, 0.5);
+}
+
+/* ================= TABLE KOLEKSI ================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.18);
+}
+
+th {
+  background: rgba(212, 175, 55, 0.25);
+  color: #d4af37;
+  font-weight: 600;
+}
+
+tr:hover {
+  background: rgba(255,255,255,0.06);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  text-align: center;
+  padding: 28px;
+  background: #051c14;
+  color: #d9e2de;
+  font-size: 0.9rem;
+  border-top: 3px solid #d4af37;
+}
